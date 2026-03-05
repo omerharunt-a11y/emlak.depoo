@@ -1,0 +1,17 @@
+/* Özel font ve yumuşak geçişler */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Hover efektleri için butonlar */
+button, a {
+    cursor: pointer;
+}
+
+/* Navbar şeffaflıktan beyaza geçiş efekti ileride eklenebilir */
